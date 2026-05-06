@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>炎焰魔龙 精灵详情 | 洛克王国攻略站</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.page-hero{padding:36px 0;color:#fff;text-align:center;}
+.spirit-layout{display:grid;grid-template-columns:320px 1fr;gap:28px;padding:28px 0 48px;align-items:start;}
+.spirit-profile{background:#fff;border-radius:var(--r);border:1px solid var(--border);overflow:hidden;box-shadow:var(--sh);}
+.sp-img{height:240px;display:flex;align-items:center;justify-content:center;}
+.sp-name-block{padding:18px 20px;border-bottom:1px solid var(--border);}
+.sp-name-block h2{font-size:22px;font-weight:700;margin-bottom:6px;}
+.sp-tags{display:flex;gap:8px;flex-wrap:wrap;}
+.sp-stats{padding:18px 20px;}
+.sp-stats h4{font-size:14px;color:var(--text-light);margin-bottom:12px;font-weight:600;}
+.stat-row{display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:13px;}
+.stat-row .lbl{width:32px;color:var(--text-mid);}
+.stat-bar{flex:1;height:8px;background:var(--bg);border-radius:4px;overflow:hidden;}
+.stat-fill{height:100%;background:linear-gradient(90deg,var(--primary-light),var(--accent));border-radius:4px;}
+.stat-row .val{width:28px;text-align:right;font-weight:700;color:var(--primary);font-size:13px;}
+.evo-chain{padding:16px 20px;border-top:1px solid var(--border);}
+.evo-chain h4{font-size:14px;color:var(--text-light);margin-bottom:12px;}
+.evo-steps{display:flex;align-items:center;gap:8px;}
+.evo-step{text-align:center;font-size:12px;}
+.evo-step .evo-icon{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 4px;font-size:22px;}
+.evo-arrow{color:var(--accent);font-size:18px;font-weight:700;}
+.skill-section{background:#fff;border-radius:var(--r);border:1px solid var(--border);padding:22px 24px;margin-bottom:20px;box-shadow:var(--sh);}
+.skill-section h3{font-family:'ZCOOL KuaiLe',cursive;font-size:20px;color:var(--primary);margin-bottom:16px;}
+.skill-table{width:100%;border-collapse:collapse;font-size:14px;}
+.skill-table th{background:var(--primary);color:#fff;padding:10px 14px;text-align:left;font-weight:600;}
+.skill-table td{padding:10px 14px;border-bottom:1px solid var(--border);}
+.skill-table tr:last-child td{border-bottom:none;}
+.skill-table tr:hover td{background:var(--bg);}
+@media(max-width:900px){.spirit-layout{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="ad-slot"><div class="ad-inner ad-728">📢 广告位 728×90</div></div>
+<header class="site-header">
+  <div class="container hdr-inner">
+    <a href="../index.html" class="logo"><span class="logo-icon">🌟</span><span class="logo-text">洛克王国攻略</span></a>
+    <nav class="main-nav">
+      <a href="../index.html">首页</a><a href="spirits.html" class="active">精灵图鉴</a>
+      <a href="dungeons.html">副本攻略</a><a href="quests.html">任务指南</a>
+      <a href="newbie.html">新手教程</a><a href="items.html">道具大全</a><a href="events.html">活动资讯</a>
+    </nav>
+    <div class="hdr-search"><input type="text" placeholder="搜索攻略…"><button>🔍</button></div>
+  </div>
+</header>
+
+<div class="page-hero" style="background:linear-gradient(135deg,#5c1400,#b83000)">
+  <h1 style="font-family:'ZCOOL KuaiLe',cursive;font-size:36px;color:#fff;">炎焰魔龙</h1>
+  <p style="color:rgba(255,255,255,.8)">🔥 火系 · SSR稀有度 · 进化第3形态</p>
+</div>
+
+<div class="container">
+  <div class="spirit-layout">
+    <div>
+      <div class="spirit-profile">
+        <div class="sp-img" style="background:linear-gradient(135deg,#5c1400,#b83000)">
+          <svg viewBox="0 0 140 140" width="140" height="140" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="70" cy="85" rx="38" ry="32" fill="#ff6a20"/>
+            <polygon points="70,12 82,48 58,48" fill="#ff3300"/>
+            <polygon points="48,20 62,54 32,57" fill="#cc2200"/>
+            <polygon points="92,20 78,54 108,57" fill="#cc2200"/>
+            <circle cx="52" cy="70" r="14" fill="#ffe0c0"/>
+            <circle cx="88" cy="70" r="14" fill="#ffe0c0"/>
+            <circle cx="52" cy="73" r="9" fill="#1a0000"/>
+            <circle cx="88" cy="73" r="9" fill="#1a0000"/>
+            <circle cx="55" cy="68" r="4" fill="#fff"/>
+            <circle cx="91" cy="68" r="4" fill="#fff"/>
+            <path d="M50 92 Q70 104 90 92" stroke="#8b1a00" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <ellipse cx="22" cy="95" rx="18" ry="10" fill="#b83000" transform="rotate(-22,22,95)"/>
+            <ellipse cx="118" cy="95" rx="18" ry="10" fill="#b83000" transform="rotate(22,118,95)"/>
+            <ellipse cx="70" cy="118" rx="28" ry="8" fill="#8b1a00"/>
+          </svg>
+        </div>
+        <div class="sp-name-block">
+          <h2>炎焰魔龙</h2>
+          <div class="sp-tags">
+            <span class="type-pill pill-fire">🔥 火系</span>
+            <span class="rarity r-ssr" style="font-size:12px;padding:2px 10px;border-radius:20px;background:#fff3cd;color:#856404;font-weight:700;">SSR</span>
+          </div>
+        </div>
+        <div class="sp-stats">
+          <h4>基础属性</h4>
+          <div class="stat-row"><span class="lbl">攻击</span><div class="stat-bar"><div class="stat-fill" style="width:92%"></div></div><span class="val">92</span></div>
+          <div class="stat-row"><span class="lbl">防御</span><div class="stat-bar"><div class="stat-fill" style="width:65%"></div></div><span class="val">65</span></div>
+          <div class="stat-row"><span class="lbl">速度</span><div class="stat-bar"><div class="stat-fill" style="width:78%"></div></div><span class="val">78</span></div>
+          <div class="stat-row"><span class="lbl">HP</span><div class="stat-bar"><div class="stat-fill" style="width:85%"></div></div><span class="val">85</span></div>
+          <div class="stat-row"><span class="lbl">特攻</span><div class="stat-bar"><div class="stat-fill" style="width:88%"></div></div><span class="val">88</span></div>
+        </div>
+        <div class="evo-chain">
+          <h4>进化路线</h4>
+          <div class="evo-steps">
+            <div class="evo-step"><div class="evo-icon" style="background:#fde8e8">🥚</div><div>炎焰幼龙</div></div>
+            <span class="evo-arrow">→</span>
+            <div class="evo-step"><div class="evo-icon" style="background:#ffcdb0">🦎</div><div>炎龙战士</div></div>
+            <span class="evo-arrow">→</span>
+            <div class="evo-step"><div class="evo-icon" style="background:#ff8a50">🐉</div><div style="color:var(--fire);font-weight:700">炎焰魔龙</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="skill-section">
+        <h3>⚔️ 技能列表</h3>
+        <table class="skill-table">
+          <thead><tr><th>技能名</th><th>类型</th><th>威力</th><th>解锁等级</th><th>效果说明</th></tr></thead>
+          <tbody>
+            <tr><td>🔥 炎爆冲击</td><td><span class="type-pill pill-fire" style="font-size:11px">火系攻击</span></td><td>80</td><td>1级</td><td>对单体造成火系伤害</td></tr>
+            <tr><td>🌋 熔岩喷发</td><td><span class="type-pill pill-fire" style="font-size:11px">火系攻击</span></td><td>120</td><td>20级</td><td>对全体敌人造成火系伤害，附加燃烧状态</td></tr>
+            <tr><td>⚡ 龙之怒吼</td><td><span class="type-pill pill-fire" style="font-size:11px">强化</span></td><td>—</td><td>40级</td><td>自身攻击力+50%，持续3回合</td></tr>
+            <tr><td>💥 终焉炎爪</td><td><span class="type-pill pill-fire" style="font-size:11px">必杀技</span></td><td>200</td><td>满级</td><td>对单体造成2倍火系真实伤害，无视防御</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="skill-section">
+        <h3>📋 培养建议</h3>
+        <p style="font-size:15px;color:var(--text-mid);line-height:1.8;margin-bottom:12px">
+          炎焰魔龙定位为<strong>纯输出型精灵</strong>，主要技能点应优先加点攻击与特攻属性。
+          在副本中推荐携带到火系弱点的副本使用，可发挥最大输出效果。
+        </p>
+        <p style="font-size:15px;color:var(--text-mid);line-height:1.8;margin-bottom:12px">
+          满级后推荐技能搭配：<strong>终焉炎爪 + 龙之怒吼 + 熔岩喷发</strong>，先用龙之怒吼强化，
+          再用熔岩喷发打全体，最后终焉炎爪收割。
+        </p>
+        <div style="background:#fff0eb;border-left:4px solid var(--fire);padding:14px 18px;border-radius:0 var(--r-sm) var(--r-sm) 0;font-size:14px;color:#8b2000">
+          ⚠️ 注意：炎焰魔龙防御较低，在PVP中容易被水系精灵克制，需搭配防御型精灵保护。
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer"><div class="container">
+  <div class="ftr-grid">
+    <div class="ftr-about"><div class="ftr-logo">🌟 洛克王国攻略站</div><p>专注洛克王国游戏攻略。</p><div class="ftr-social"><a href="#">微博</a><a href="#">B站</a></div></div>
+    <div class="ftr-col"><h4>攻略分类</h4><ul><li><a href="spirits.html">精灵图鉴</a></li><li><a href="dungeons.html">副本攻略</a></li><li><a href="quests.html">任务指南</a></li></ul></div>
+    <div class="ftr-col"><h4>快速链接</h4><ul><li><a href="newbie.html">新手教程</a></li><li><a href="../index.html">返回首页</a></li></ul></div>
+  </div>
+  <div class="ftr-bottom">© 2024 洛克王国攻略站 | 本站为玩家自制攻略网站，与官方无关</div>
+</div></footer>
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+<script>window.addEventListener('scroll',()=>{const b=document.getElementById('btt');if(b)b.className='btt'+(window.scrollY>300?' show':'');});</script>
+</body></html>

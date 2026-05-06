@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>精灵图鉴 | 洛克王国攻略站</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.page-hero{background:linear-gradient(135deg,#0d0730,#1e1060,#2c0f6e);padding:36px 0;color:#fff;text-align:center;}
+.page-hero h1{font-family:'ZCOOL KuaiLe',cursive;font-size:38px;color:var(--accent);margin-bottom:8px;}
+.page-hero p{color:rgba(255,255,255,.7);font-size:15px;}
+.filter-bar{background:#fff;padding:18px 0;box-shadow:0 2px 8px rgba(30,16,96,.08);margin-bottom:28px;}
+.filter-bar .container{display:flex;gap:10px;flex-wrap:wrap;align-items:center;}
+.filter-btn{padding:7px 18px;border-radius:20px;border:2px solid var(--border);background:#fff;
+  font-size:13px;font-weight:600;cursor:pointer;transition:all .18s;color:var(--text-mid);}
+.filter-btn:hover,.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+.filter-btn.fire-btn.active{background:var(--fire);border-color:var(--fire);}
+.filter-btn.water-btn.active{background:var(--water);border-color:var(--water);}
+.spirits-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px;padding:0 0 40px;}
+.spirit-item{background:#fff;border-radius:var(--r);border:1px solid var(--border);
+  overflow:hidden;box-shadow:var(--sh);transition:all .22s;cursor:pointer;}
+.spirit-item:hover{box-shadow:var(--sh-md);transform:translateY(-4px);}
+.si-img{height:130px;display:flex;align-items:center;justify-content:center;}
+.si-info{padding:12px 14px;}
+.si-info h4{font-size:15px;font-weight:700;margin-bottom:5px;}
+.si-meta{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
+.rarity{font-size:12px;font-weight:700;padding:2px 8px;border-radius:20px;}
+.r-ssr{background:#fff3cd;color:#856404;}
+.r-sr{background:#e8e4ff;color:var(--primary);}
+.r-r{background:#e0f9f6;color:var(--wind);}
+.si-stats-mini{display:flex;gap:6px;font-size:11px;color:var(--text-light);}
+.si-btn{display:block;text-align:center;padding:9px;background:var(--bg);
+  color:var(--primary);font-size:12px;font-weight:600;border-top:1px solid var(--border);transition:background .18s;}
+.si-btn:hover{background:var(--primary);color:#fff;}
+</style>
+</head>
+<body>
+<div class="ad-slot"><div class="ad-inner ad-728">📢 广告位 728×90</div></div>
+<header class="site-header">
+  <div class="container hdr-inner">
+    <a href="../index.html" class="logo"><span class="logo-icon">🌟</span><span class="logo-text">洛克王国攻略</span></a>
+    <nav class="main-nav">
+      <a href="../index.html">首页</a>
+      <a href="spirits.html" class="active">精灵图鉴</a>
+      <a href="dungeons.html">副本攻略</a>
+      <a href="quests.html">任务指南</a>
+      <a href="newbie.html">新手教程</a>
+      <a href="items.html">道具大全</a>
+      <a href="events.html">活动资讯</a>
+    </nav>
+    <div class="hdr-search"><input type="text" placeholder="搜索攻略…"><button>🔍</button></div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <h1>📖 精灵图鉴</h1>
+  <p>收录全部精灵属性数据、进化路线、技能列表与培养攻略</p>
+</div>
+
+<div class="filter-bar">
+  <div class="container">
+    <span style="font-size:14px;font-weight:600;color:var(--text-mid);margin-right:6px;">属性筛选：</span>
+    <button class="filter-btn active" onclick="filterSpirits('all',this)">全部</button>
+    <button class="filter-btn fire-btn" onclick="filterSpirits('fire',this)">🔥 火系</button>
+    <button class="filter-btn water-btn" onclick="filterSpirits('water',this)">💧 水系</button>
+    <button class="filter-btn" onclick="filterSpirits('earth',this)" style="--c:#38a336">🌿 土系</button>
+    <button class="filter-btn" onclick="filterSpirits('wind',this)">🌪 风系</button>
+    <button class="filter-btn" onclick="filterSpirits('light',this)">✨ 光系</button>
+    <button class="filter-btn" onclick="filterSpirits('dark',this)">🌑 暗系</button>
+    <span style="margin-left:auto;font-size:13px;color:var(--text-light)">共 <strong id="countNum">12</strong> 只精灵</span>
+  </div>
+</div>
+
+<div class="container">
+  <div class="spirits-grid" id="spiritsGrid">
+
+    <!-- 炎焰魔龙 -->
+    <a href="spirit-detail.html?id=dragon-fire" class="spirit-item" data-type="fire">
+      <div class="si-img" style="background:linear-gradient(135deg,#5c1400,#b83000)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="58" rx="26" ry="22" fill="#ff6a20"/>
+          <polygon points="50,8 60,34 40,34" fill="#ff3300"/>
+          <polygon points="34,14 44,38 22,40" fill="#cc2200"/>
+          <polygon points="66,14 56,38 78,40" fill="#cc2200"/>
+          <circle cx="36" cy="48" r="9" fill="#ffe0c0"/>
+          <circle cx="64" cy="48" r="9" fill="#ffe0c0"/>
+          <circle cx="36" cy="50" r="6" fill="#1a0000"/>
+          <circle cx="64" cy="50" r="6" fill="#1a0000"/>
+          <circle cx="38" cy="47" r="2.5" fill="#fff"/>
+          <circle cx="66" cy="47" r="2.5" fill="#fff"/>
+          <path d="M36 64 Q50 72 64 64" stroke="#8b1a00" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="18" cy="66" rx="12" ry="7" fill="#b83000" transform="rotate(-20,18,66)"/>
+          <ellipse cx="82" cy="66" rx="12" ry="7" fill="#b83000" transform="rotate(20,82,66)"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>炎焰魔龙</h4><span class="rarity r-ssr">SSR</span></div>
+        <div class="si-stats-mini"><span>攻92</span><span>防65</span><span>速78</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <!-- 深海巨兽 -->
+    <a href="spirit-detail.html?id=sea-beast" class="spirit-item" data-type="water">
+      <div class="si-img" style="background:linear-gradient(135deg,#083060,#0a4a8a)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="60" rx="28" ry="24" fill="#1a7ae8"/>
+          <path d="M18 50 Q14 32 32 36 Q22 24 34 28 Q26 12 50 20 Q74 12 66 28 Q78 24 68 36 Q86 32 82 50" fill="#2590f8"/>
+          <circle cx="36" cy="48" r="9" fill="#fff"/>
+          <circle cx="64" cy="48" r="9" fill="#fff"/>
+          <circle cx="36" cy="50" r="6" fill="#082850"/>
+          <circle cx="64" cy="50" r="6" fill="#082850"/>
+          <circle cx="38" cy="47" r="2.5" fill="#fff"/>
+          <circle cx="66" cy="47" r="2.5" fill="#fff"/>
+          <path d="M10 72 Q22 64 34 74 Q12 78 10 72Z" fill="#1a7ae8"/>
+          <path d="M90 72 Q78 64 66 74 Q88 78 90 72Z" fill="#1a7ae8"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>深海巨兽</h4><span class="rarity r-ssr">SSR</span></div>
+        <div class="si-stats-mini"><span>攻70</span><span>防95</span><span>速55</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <!-- 飓风战鹰 -->
+    <a href="spirit-detail.html?id=wind-hawk" class="spirit-item" data-type="wind">
+      <div class="si-img" style="background:linear-gradient(135deg,#004838,#007a6a)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="60" rx="24" ry="20" fill="#15b8a0"/>
+          <path d="M12 38 Q30 20 50 34 Q70 20 88 38 Q68 28 50 46 Q32 28 12 38Z" fill="#20d4bc"/>
+          <circle cx="36" cy="52" r="9" fill="#fff"/>
+          <circle cx="64" cy="52" r="9" fill="#fff"/>
+          <circle cx="36" cy="54" r="6" fill="#003830"/>
+          <circle cx="64" cy="54" r="6" fill="#003830"/>
+          <circle cx="38" cy="51" r="2.5" fill="#fff"/>
+          <circle cx="66" cy="51" r="2.5" fill="#fff"/>
+          <polygon points="50,60 46,74 50,70 54,74" fill="#ffe040"/>
+          <path d="M20 68 Q10 78 24 82" stroke="#15b8a0" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M80 68 Q90 78 76 82" stroke="#15b8a0" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>飓风战鹰</h4><span class="rarity r-sr">SR</span></div>
+        <div class="si-stats-mini"><span>攻75</span><span>防60</span><span>速99</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <!-- 光芒圣兽 -->
+    <a href="spirit-detail.html?id=holy-beast" class="spirit-item" data-type="light">
+      <div class="si-img" style="background:linear-gradient(135deg,#3a2800,#7a5800)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="58" rx="24" ry="22" fill="#d4a010"/>
+          <polygon points="50,6 56,24 74,24 60,34 66,52 50,42 34,52 40,34 26,24 44,24" fill="#ffd700"/>
+          <circle cx="38" cy="55" r="8" fill="#fff9e0"/>
+          <circle cx="62" cy="55" r="8" fill="#fff9e0"/>
+          <circle cx="38" cy="56" r="5" fill="#3a2800"/>
+          <circle cx="62" cy="56" r="5" fill="#3a2800"/>
+          <circle cx="39.5" cy="54.5" r="2" fill="#fff"/>
+          <circle cx="63.5" cy="54.5" r="2" fill="#fff"/>
+          <path d="M38 68 Q50 74 62 68" stroke="#7a5800" stroke-width="2" fill="none"/>
+          <ellipse cx="50" cy="28" rx="8" ry="4" fill="#ffe040" opacity=".6"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>光芒圣兽</h4><span class="rarity r-ssr">SSR</span></div>
+        <div class="si-stats-mini"><span>攻68</span><span>防80</span><span>速82</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <!-- 暗影刺客 -->
+    <a href="spirit-detail.html?id=shadow-rogue" class="spirit-item" data-type="dark">
+      <div class="si-img" style="background:linear-gradient(135deg,#1a0040,#3d0080)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="60" rx="22" ry="20" fill="#7c3aed"/>
+          <path d="M28 40 Q36 20 50 30 Q64 20 72 40 Q60 28 50 42 Q40 28 28 40Z" fill="#9d5af0"/>
+          <circle cx="38" cy="52" r="8" fill="#d4c0ff"/>
+          <circle cx="62" cy="52" r="8" fill="#d4c0ff"/>
+          <circle cx="38" cy="53" r="5" fill="#1a0040"/>
+          <circle cx="62" cy="53" r="5" fill="#1a0040"/>
+          <circle cx="39" cy="51" r="2" fill="#fff"/>
+          <circle cx="63" cy="51" r="2" fill="#fff"/>
+          <path d="M20 65 Q14 75 24 78" stroke="#7c3aed" stroke-width="3" fill="none"/>
+          <path d="M80 65 Q86 75 76 78" stroke="#7c3aed" stroke-width="3" fill="none"/>
+          <ellipse cx="50" cy="74" rx="5" ry="2" fill="#5020b0"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>暗影刺客</h4><span class="rarity r-sr">SR</span></div>
+        <div class="si-stats-mini"><span>攻88</span><span>防50</span><span>速95</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <!-- 大地守护者 -->
+    <a href="spirit-detail.html?id=earth-guardian" class="spirit-item" data-type="earth">
+      <div class="si-img" style="background:linear-gradient(135deg,#0a2010,#1a4020)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="64" rx="28" ry="22" fill="#38a336"/>
+          <ellipse cx="50" cy="48" rx="20" ry="28" fill="#4abe48"/>
+          <ellipse cx="50" cy="38" rx="14" ry="16" fill="#60d45e"/>
+          <circle cx="40" cy="50" r="8" fill="#c8f0c6"/>
+          <circle cx="60" cy="50" r="8" fill="#c8f0c6"/>
+          <circle cx="40" cy="52" r="5" fill="#0a2010"/>
+          <circle cx="60" cy="52" r="5" fill="#0a2010"/>
+          <circle cx="41.5" cy="50" r="2" fill="#fff"/>
+          <circle cx="61.5" cy="50" r="2" fill="#fff"/>
+          <path d="M38 64 Q50 70 62 64" stroke="#1a4020" stroke-width="2" fill="none"/>
+          <circle cx="30" cy="42" r="5" fill="#ffd700" opacity=".7"/>
+          <circle cx="70" cy="46" r="4" fill="#ffd700" opacity=".5"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>大地守护者</h4><span class="rarity r-sr">SR</span></div>
+        <div class="si-stats-mini"><span>攻65</span><span>防92</span><span>速48</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <!-- 更多精灵占位 -->
+    <a href="spirit-detail.html?id=fire-fox" class="spirit-item" data-type="fire">
+      <div class="si-img" style="background:linear-gradient(135deg,#4a0800,#9a2000)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="62" rx="24" ry="20" fill="#ff6020"/>
+          <polygon points="34,20 42,44 26,44" fill="#ff3300"/>
+          <polygon points="66,20 58,44 74,44" fill="#ff3300"/>
+          <ellipse cx="50" cy="50" rx="18" ry="16" fill="#ff8040"/>
+          <circle cx="40" cy="52" r="7" fill="#fff"/>
+          <circle cx="60" cy="52" r="7" fill="#fff"/>
+          <circle cx="40" cy="54" r="4.5" fill="#1a0000"/>
+          <circle cx="60" cy="54" r="4.5" fill="#1a0000"/>
+          <circle cx="41.5" cy="52" r="1.8" fill="#fff"/>
+          <circle cx="61.5" cy="52" r="1.8" fill="#fff"/>
+          <ellipse cx="40" cy="62" rx="5" ry="3" fill="#ffaa80"/>
+          <ellipse cx="60" cy="62" rx="5" ry="3" fill="#ffaa80"/>
+          <path d="M42 66 Q50 72 58 66" stroke="#cc3000" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>炎狐战士</h4><span class="rarity r-r">R</span></div>
+        <div class="si-stats-mini"><span>攻72</span><span>防55</span><span>速80</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <a href="spirit-detail.html?id=ice-wolf" class="spirit-item" data-type="water">
+      <div class="si-img" style="background:linear-gradient(135deg,#0a2040,#0a4080)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="60" rx="26" ry="22" fill="#60a8e0"/>
+          <polygon points="36,16 44,40 28,40" fill="#a0c8f0"/>
+          <polygon points="64,16 56,40 72,40" fill="#a0c8f0"/>
+          <ellipse cx="50" cy="52" rx="20" ry="16" fill="#90c4f0"/>
+          <circle cx="38" cy="52" r="8" fill="#fff"/>
+          <circle cx="62" cy="52" r="8" fill="#fff"/>
+          <circle cx="38" cy="54" r="5" fill="#0a2040"/>
+          <circle cx="62" cy="54" r="5" fill="#0a2040"/>
+          <circle cx="39.5" cy="52" r="2" fill="#fff"/>
+          <circle cx="63.5" cy="52" r="2" fill="#fff"/>
+          <path d="M40 66 Q50 72 60 66" stroke="#0a4080" stroke-width="2" fill="none"/>
+          <ellipse cx="50" cy="36" rx="10" ry="4" fill="#d0e8ff" opacity=".7"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>冰霜冰狼</h4><span class="rarity r-sr">SR</span></div>
+        <div class="si-stats-mini"><span>攻78</span><span>防70</span><span>速72</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <a href="spirit-detail.html?id=stone-golem" class="spirit-item" data-type="earth">
+      <div class="si-img" style="background:linear-gradient(135deg,#1a1008,#3a2810)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <rect x="28" y="30" width="44" height="52" rx="8" fill="#7a6040"/>
+          <rect x="20" y="40" width="16" height="28" rx="6" fill="#8a7050"/>
+          <rect x="64" y="40" width="16" height="28" rx="6" fill="#8a7050"/>
+          <rect x="36" y="72" width="12" height="20" rx="4" fill="#7a6040"/>
+          <rect x="52" y="72" width="12" height="20" rx="4" fill="#7a6040"/>
+          <ellipse cx="50" cy="36" rx="18" ry="14" fill="#9a8060"/>
+          <circle cx="40" cy="34" r="7" fill="#c0a860"/>
+          <circle cx="60" cy="34" r="7" fill="#c0a860"/>
+          <circle cx="40" cy="35" r="4" fill="#1a1008"/>
+          <circle cx="60" cy="35" r="4" fill="#1a1008"/>
+          <circle cx="41" cy="33.5" r="1.5" fill="#fff"/>
+          <circle cx="61" cy="33.5" r="1.5" fill="#fff"/>
+          <path d="M40 46 Q50 50 60 46" stroke="#5a4020" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>磐石魔像</h4><span class="rarity r-r">R</span></div>
+        <div class="si-stats-mini"><span>攻55</span><span>防99</span><span>速30</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <a href="spirit-detail.html?id=thunder-bird" class="spirit-item" data-type="wind">
+      <div class="si-img" style="background:linear-gradient(135deg,#0a1a30,#103060)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 50 Q30 20 50 35 Q70 20 90 50 Q70 35 50 55 Q30 35 10 50Z" fill="#4080c0"/>
+          <ellipse cx="50" cy="62" rx="18" ry="16" fill="#5090d8"/>
+          <circle cx="40" cy="56" r="7" fill="#d0e8ff"/>
+          <circle cx="60" cy="56" r="7" fill="#d0e8ff"/>
+          <circle cx="40" cy="58" r="4.5" fill="#0a1a30"/>
+          <circle cx="60" cy="58" r="4.5" fill="#0a1a30"/>
+          <circle cx="41.5" cy="56" r="1.8" fill="#fff"/>
+          <circle cx="61.5" cy="56" r="1.8" fill="#fff"/>
+          <polygon points="50,62 48,72 50,68 52,72" fill="#ffe040"/>
+          <polygon points="50,72 48,82 50,78 52,82" fill="#ffe040"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>雷鸣神鹰</h4><span class="rarity r-ssr">SSR</span></div>
+        <div class="si-stats-mini"><span>攻85</span><span>防62</span><span>速90</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <a href="spirit-detail.html?id=light-fairy" class="spirit-item" data-type="light">
+      <div class="si-img" style="background:linear-gradient(135deg,#2a1a00,#5a3a00)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="58" rx="20" ry="18" fill="#f0c830"/>
+          <path d="M20 40 Q35 25 50 38 Q65 25 80 40 Q65 30 50 46 Q35 30 20 40Z" fill="#ffe060"/>
+          <path d="M15 55 Q25 42 36 52" fill="#ffe060"/>
+          <path d="M85 55 Q75 42 64 52" fill="#ffe060"/>
+          <circle cx="40" cy="54" r="8" fill="#fffde0"/>
+          <circle cx="60" cy="54" r="8" fill="#fffde0"/>
+          <circle cx="40" cy="55" r="5" fill="#2a1a00"/>
+          <circle cx="60" cy="55" r="5" fill="#2a1a00"/>
+          <circle cx="41.5" cy="53.5" r="2" fill="#fff"/>
+          <circle cx="61.5" cy="53.5" r="2" fill="#fff"/>
+          <path d="M40 66 Q50 72 60 66" stroke="#7a5000" stroke-width="2" fill="none"/>
+          <circle cx="50" cy="28" r="6" fill="#ffd700"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>圣光仙子</h4><span class="rarity r-sr">SR</span></div>
+        <div class="si-stats-mini"><span>攻60</span><span>防75</span><span>速88</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+    <a href="spirit-detail.html?id=dark-dragon" class="spirit-item" data-type="dark">
+      <div class="si-img" style="background:linear-gradient(135deg,#0d0020,#280050)">
+        <svg viewBox="0 0 100 100" width="90" height="90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="50" cy="60" rx="24" ry="22" fill="#5020a0"/>
+          <polygon points="50,8 58,32 42,32" fill="#7030c0"/>
+          <polygon points="30,15 42,36 18,38" fill="#6020b0"/>
+          <polygon points="70,15 58,36 82,38" fill="#6020b0"/>
+          <circle cx="38" cy="52" r="9" fill="#c8a0ff"/>
+          <circle cx="62" cy="52" r="9" fill="#c8a0ff"/>
+          <circle cx="38" cy="54" r="6" fill="#0d0020"/>
+          <circle cx="62" cy="54" r="6" fill="#0d0020"/>
+          <circle cx="39.5" cy="52" r="2.2" fill="#ff4080"/>
+          <circle cx="63.5" cy="52" r="2.2" fill="#ff4080"/>
+          <path d="M36 66 Q50 74 64 66" stroke="#3010a0" stroke-width="2.5" fill="none"/>
+          <ellipse cx="22" cy="68" rx="10" ry="6" fill="#5020a0" transform="rotate(-25,22,68)"/>
+          <ellipse cx="78" cy="68" rx="10" ry="6" fill="#5020a0" transform="rotate(25,78,68)"/>
+        </svg>
+      </div>
+      <div class="si-info">
+        <div class="si-meta"><h4>混沌暗龙</h4><span class="rarity r-ssr">SSR</span></div>
+        <div class="si-stats-mini"><span>攻94</span><span>防68</span><span>速75</span></div>
+      </div>
+      <span class="si-btn">查看详情</span>
+    </a>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="ftr-grid">
+      <div class="ftr-about"><div class="ftr-logo">🌟 洛克王国攻略站</div><p>专注洛克王国游戏攻略，为玩家提供最全面的游戏指南。</p><div class="ftr-social"><a href="#">微博</a><a href="#">B站</a><a href="#">QQ群</a></div></div>
+      <div class="ftr-col"><h4>攻略分类</h4><ul><li><a href="spirits.html">精灵图鉴</a></li><li><a href="dungeons.html">副本攻略</a></li><li><a href="quests.html">任务指南</a></li><li><a href="items.html">道具大全</a></li></ul></div>
+      <div class="ftr-col"><h4>快速链接</h4><ul><li><a href="newbie.html">新手教程</a></li><li><a href="events.html">活动资讯</a></li><li><a href="../index.html">返回首页</a></li></ul></div>
+    </div>
+    <div class="ftr-bottom">© 2024 洛克王国攻略站 | 本站为玩家自制攻略网站，与官方无关</div>
+  </div>
+</footer>
+
+<script>
+function filterSpirits(type, btn){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const items=document.querySelectorAll('.spirit-item');
+  let count=0;
+  items.forEach(item=>{
+    const show=type==='all'||item.dataset.type===type;
+    item.style.display=show?'':'none';
+    if(show)count++;
+  });
+  document.getElementById('countNum').textContent=count;
+}
+window.addEventListener('scroll',()=>{
+  const b=document.getElementById('btt');
+  if(b) b.className='btt'+(window.scrollY>300?' show':'');
+});
+</script>
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+</body>
+</html>

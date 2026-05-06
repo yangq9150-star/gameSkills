@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>洛克王国攻略站 | 最全洛克王国游戏攻略</title>
+<meta name="description" content="最权威的洛克王国攻略站，提供精灵图鉴、副本攻略、任务指南、新手教程等全方位游戏内容。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 顶部广告 -->
+<div class="ad-slot"><div class="ad-inner ad-728">📢 广告位 728×90 — 接入 Google AdSense 后显示广告</div></div>
+
+<!-- 导航 -->
+<header class="site-header">
+  <div class="container hdr-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🌟</span>
+      <span class="logo-text">洛克王国攻略</span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" class="active">首页</a>
+      <a href="pages/spirits.html">精灵图鉴</a>
+      <a href="pages/dungeons.html">副本攻略</a>
+      <a href="pages/quests.html">任务指南</a>
+      <a href="pages/newbie.html">新手教程</a>
+      <a href="pages/items.html">道具大全</a>
+      <a href="pages/events.html">活动资讯</a>
+    </nav>
+    <div class="hdr-search">
+      <input type="text" placeholder="搜索攻略…" id="hdrQ">
+      <button onclick="doSearch()">🔍</button>
+    </div>
+  </div>
+</header>
+
+<!-- 英雄区 -->
+<section class="hero">
+  <div class="container hero-wrap">
+    <div class="hero-text">
+      <h1>洛克王国<em>最全攻略站</em></h1>
+      <p>精灵图鉴 · 副本攻略 · 任务指南 · 培养秘籍</p>
+      <div class="hero-search-bar">
+        <input type="text" placeholder="搜索精灵、副本、任务…" id="heroQ">
+        <button onclick="doSearch()">立刻搜索</button>
+      </div>
+      <div class="hero-tags">
+        <a href="pages/newbie.html">新手入门</a>
+        <a href="pages/spirits.html">精灵图鉴</a>
+        <a href="pages/dungeons.html">隐藏副本</a>
+        <a href="pages/items.html">稀有道具</a>
+        <a href="pages/events.html">限时活动</a>
+      </div>
+    </div>
+    <!-- SVG 精灵展示区 -->
+    <div class="hero-spirits">
+      <a href="pages/spirit-detail.html?id=dragon-fire" class="hsp-card featured">
+        <div class="hsp-img">
+          <svg viewBox="0 0 54 54" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="27" cy="27" r="27" fill="#b83000"/>
+            <ellipse cx="27" cy="30" rx="13" ry="11" fill="#ff6a20"/>
+            <polygon points="27,6 32,18 22,18" fill="#ff3300"/>
+            <polygon points="20,10 25,20 15,22" fill="#ff5500"/>
+            <polygon points="34,10 29,20 39,22" fill="#ff5500"/>
+            <circle cx="21" cy="24" r="4" fill="#fff"/>
+            <circle cx="33" cy="24" r="4" fill="#fff"/>
+            <circle cx="21" cy="25" r="2.5" fill="#1a1a2e"/>
+            <circle cx="33" cy="25" r="2.5" fill="#1a1a2e"/>
+            <circle cx="22" cy="24" r="1" fill="#fff"/>
+            <circle cx="34" cy="24" r="1" fill="#fff"/>
+            <path d="M21 33 Q27 37 33 33" stroke="#8b1a00" stroke-width="1.5" fill="none"/>
+            <ellipse cx="14" cy="32" rx="5" ry="3" fill="#ff6a20" transform="rotate(-20,14,32)"/>
+            <ellipse cx="40" cy="32" rx="5" ry="3" fill="#ff6a20" transform="rotate(20,40,32)"/>
+          </svg>
+        </div>
+        <div class="hsp-meta">
+          <span class="hsp-name">炎焰魔龙</span>
+          <span class="type-pill pill-fire">🔥 火系 · SSR</span>
+        </div>
+      </a>
+      <a href="pages/spirit-detail.html?id=sea-beast" class="hsp-card">
+        <div class="hsp-img">
+          <svg viewBox="0 0 54 54" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="27" cy="27" r="27" fill="#0a4a8a"/>
+            <ellipse cx="27" cy="30" rx="14" ry="12" fill="#1a7ae8"/>
+            <path d="M13 28 Q10 20 20 22 Q14 16 22 18 Q18 10 27 14 Q36 10 32 18 Q40 16 34 22 Q44 20 41 28" fill="#2590f8"/>
+            <circle cx="21" cy="26" r="4" fill="#fff"/>
+            <circle cx="33" cy="26" r="4" fill="#fff"/>
+            <circle cx="21" cy="27" r="2.5" fill="#0a3060"/>
+            <circle cx="33" cy="27" r="2.5" fill="#0a3060"/>
+            <circle cx="22" cy="26" r="1" fill="#fff"/>
+            <circle cx="34" cy="26" r="1" fill="#fff"/>
+            <ellipse cx="27" cy="34" rx="6" ry="2" fill="#0e5a9e"/>
+            <path d="M8 38 Q15 34 20 40 Q10 42 8 38Z" fill="#1a7ae8"/>
+            <path d="M46 38 Q39 34 34 40 Q44 42 46 38Z" fill="#1a7ae8"/>
+          </svg>
+        </div>
+        <div class="hsp-meta">
+          <span class="hsp-name">深海巨兽</span>
+          <span class="type-pill pill-water">💧 水系 · SSR</span>
+        </div>
+      </a>
+      <a href="pages/spirit-detail.html?id=thunder-hawk" class="hsp-card">
+        <div class="hsp-img">
+          <svg viewBox="0 0 54 54" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="27" cy="27" r="27" fill="#7020a0"/>
+            <ellipse cx="27" cy="29" rx="12" ry="10" fill="#a040d0"/>
+            <path d="M10 20 Q20 10 27 18 Q34 10 44 20 Q36 14 27 22 Q18 14 10 20Z" fill="#c060f0"/>
+            <circle cx="21" cy="25" r="4" fill="#fff"/>
+            <circle cx="33" cy="25" r="4" fill="#fff"/>
+            <circle cx="21" cy="26" r="2.5" fill="#3d0080"/>
+            <circle cx="33" cy="26" r="2.5" fill="#3d0080"/>
+            <circle cx="22" cy="25" r="1" fill="#fff"/>
+            <circle cx="34" cy="25" r="1" fill="#fff"/>
+            <polygon points="27,30 25,36 27,34 29,36" fill="#ffe040"/>
+            <path d="M15 32 Q10 38 18 40" stroke="#c060f0" stroke-width="2" fill="none"/>
+            <path d="M39 32 Q44 38 36 40" stroke="#c060f0" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+        <div class="hsp-meta">
+          <span class="hsp-name">暗影魔法师</span>
+          <span class="type-pill pill-dark">🌑 暗系 · SR</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 快速导航 -->
+<section class="quick-nav">
+  <div class="container qnav-grid">
+    <a href="pages/spirits.html" class="qnav-item">
+      <div class="qnav-icon" style="background:#ede8ff">
+        <svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="12" fill="#5b35d4"/><circle cx="10" cy="13" r="3" fill="#fff"/><circle cx="18" cy="13" r="3" fill="#fff"/><path d="M9 18 Q14 22 19 18" stroke="#fff" stroke-width="1.5" fill="none"/></svg>
+      </div>
+      <h3>精灵图鉴</h3><p>全精灵属性数据</p>
+    </a>
+    <a href="pages/dungeons.html" class="qnav-item">
+      <div class="qnav-icon" style="background:#fde8e8">
+        <svg width="28" height="28" viewBox="0 0 28 28"><rect x="4" y="12" width="20" height="14" rx="2" fill="#c0392b"/><polygon points="14,2 24,12 4,12" fill="#e74c3c"/><rect x="11" y="18" width="6" height="8" rx="1" fill="#8b1a1a"/></svg>
+      </div>
+      <h3>副本攻略</h3><p>通关思路与阵容</p>
+    </a>
+    <a href="pages/quests.html" class="qnav-item">
+      <div class="qnav-icon" style="background:#e8f8e8">
+        <svg width="28" height="28" viewBox="0 0 28 28"><rect x="6" y="4" width="16" height="20" rx="2" fill="#38a336"/><line x1="10" y1="10" x2="18" y2="10" stroke="#fff" stroke-width="1.5"/><line x1="10" y1="14" x2="18" y2="14" stroke="#fff" stroke-width="1.5"/><line x1="10" y1="18" x2="15" y2="18" stroke="#fff" stroke-width="1.5"/></svg>
+      </div>
+      <h3>任务指南</h3><p>主线支线全收录</p>
+    </a>
+    <a href="pages/newbie.html" class="qnav-item">
+      <div class="qnav-icon" style="background:#e0f9f6">
+        <svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="10" r="6" fill="#15b8a0"/><path d="M4 24 Q4 18 14 18 Q24 18 24 24" fill="#15b8a0"/><polygon points="14,5 16,9 12,9" fill="#fff"/></svg>
+      </div>
+      <h3>新手教程</h3><p>零基础快速上手</p>
+    </a>
+    <a href="pages/items.html" class="qnav-item">
+      <div class="qnav-icon" style="background:#e6f2ff">
+        <svg width="28" height="28" viewBox="0 0 28 28"><rect x="8" y="8" width="12" height="14" rx="2" fill="#1a7ae8"/><circle cx="14" cy="6" r="3" fill="#1a7ae8"/><rect x="12" y="3" width="4" height="4" rx="1" fill="#aad4ff"/><circle cx="14" cy="15" r="3" fill="#fff" opacity=".8"/></svg>
+      </div>
+      <h3>道具大全</h3><p>物品获取与使用</p>
+    </a>
+    <a href="pages/events.html" class="qnav-item">
+      <div class="qnav-icon" style="background:#fff8e0">
+        <svg width="28" height="28" viewBox="0 0 28 28"><polygon points="14,3 17,11 26,11 19,16 22,24 14,19 6,24 9,16 2,11 11,11" fill="#f5a623"/></svg>
+      </div>
+      <h3>活动资讯</h3><p>限时活动不错过</p>
+    </a>
+  </div>
+</section>
+
+<!-- 主要内容 -->
+<main class="main-wrap">
+  <div class="container two-col">
+
+    <!-- 左侧 -->
+    <div>
+      <!-- 最新攻略 -->
+      <div class="mb-32">
+        <div class="sec-hdr">
+          <h2>🔥 最新攻略</h2>
+          <a href="pages/dungeons.html" class="see-all">查看全部 →</a>
+        </div>
+        <div class="article-list">
+
+          <!-- 文章1 -->
+          <a href="pages/guide-detail.html" class="art-card featured">
+            <div class="art-thumb">
+              <svg viewBox="0 0 150 120" xmlns="http://www.w3.org/2000/svg" style="height:120px">
+                <defs><radialGradient id="g1" cx="50%" cy="50%"><stop offset="0%" stop-color="#3d0080"/><stop offset="100%" stop-color="#0d0030"/></radialGradient></defs>
+                <rect width="150" height="120" fill="url(#g1)"/>
+                <rect x="30" y="60" width="90" height="50" rx="4" fill="#2a0060"/>
+                <polygon points="75,20 110,60 40,60" fill="#4a0090"/>
+                <rect x="55" y="70" width="40" height="40" rx="2" fill="#1a0040"/>
+                <rect x="65" y="40" width="20" height="20" rx="2" fill="#6020b0"/>
+                <circle cx="75" cy="50" r="6" fill="#ff9900"/>
+                <line x1="30" y1="60" x2="30" y2="110" stroke="#6030a0" stroke-width="2"/>
+                <line x1="120" y1="60" x2="120" y2="110" stroke="#6030a0" stroke-width="2"/>
+                <circle cx="38" cy="55" r="5" fill="#ff4400"/>
+                <circle cx="112" cy="55" r="5" fill="#ff4400"/>
+                <ellipse cx="75" cy="38" rx="15" ry="6" fill="#8040c0" opacity=".5"/>
+              </svg>
+              <span class="art-hot-badge">🔥 热门</span>
+            </div>
+            <div class="art-body">
+              <div class="art-meta">
+                <span class="cat-badge cb-dungeon">副本攻略</span>
+                <span class="art-date">2024-03-15</span>
+              </div>
+              <h3>【最新】远古神殿终极副本完整通关攻略，附最强阵容推荐</h3>
+              <p>远古神殿共5层，终Boss为混沌古神。本文详解每层机制、Boss弱点以及推荐阵容，助你一次通关。</p>
+              <div class="art-footer"><span>👁 12,847</span><span>💬 234</span></div>
+            </div>
+          </a>
+
+          <!-- 文章2 -->
+          <a href="pages/spirit-detail.html?id=dragon-fire" class="art-card">
+            <div class="art-thumb">
+              <svg viewBox="0 0 150 120" xmlns="http://www.w3.org/2000/svg" style="height:120px">
+                <rect width="150" height="120" fill="#5c1400"/>
+                <ellipse cx="75" cy="75" rx="40" ry="35" fill="#b83000"/>
+                <polygon points="75,15 85,45 65,45" fill="#ff3300"/>
+                <polygon points="55,22 65,48 42,50" fill="#cc2200"/>
+                <polygon points="95,22 85,48 108,50" fill="#cc2200"/>
+                <circle cx="58" cy="60" r="11" fill="#ffe0c0"/>
+                <circle cx="92" cy="60" r="11" fill="#ffe0c0"/>
+                <circle cx="58" cy="62" r="7" fill="#1a0000"/>
+                <circle cx="92" cy="62" r="7" fill="#1a0000"/>
+                <circle cx="60" cy="60" r="3" fill="#fff"/>
+                <circle cx="94" cy="60" r="3" fill="#fff"/>
+                <path d="M58 78 Q75 88 92 78" stroke="#8b1a00" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <ellipse cx="30" cy="80" rx="14" ry="8" fill="#b83000" transform="rotate(-25,30,80)"/>
+                <ellipse cx="120" cy="80" rx="14" ry="8" fill="#b83000" transform="rotate(25,120,80)"/>
+                <ellipse cx="75" cy="105" rx="20" ry="6" fill="#8b1a00"/>
+              </svg>
+            </div>
+            <div class="art-body">
+              <div class="art-meta">
+                <span class="cat-badge cb-spirit">精灵攻略</span>
+                <span class="art-date">2024-03-14</span>
+              </div>
+              <h3>炎焰魔龙进化路线及技能加点完全攻略</h3>
+              <p>炎焰魔龙是火系最强精灵，本文详细介绍进化条件、推荐技能搭配与培养优先级。</p>
+              <div class="art-footer"><span>👁 8,234</span><span>💬 156</span></div>
+            </div>
+          </a>
+
+          <!-- 文章3 -->
+          <a href="pages/quests.html" class="art-card">
+            <div class="art-thumb">
+              <svg viewBox="0 0 150 120" xmlns="http://www.w3.org/2000/svg" style="height:120px">
+                <rect width="150" height="120" fill="#0a3a18"/>
+                <circle cx="75" cy="60" r="40" fill="#1a6632"/>
+                <ellipse cx="75" cy="90" rx="30" ry="10" fill="#0a3a18"/>
+                <polygon points="75,20 90,55 60,55" fill="#2a9a4a"/>
+                <polygon points="60,40 78,65 42,65" fill="#30b050"/>
+                <polygon points="90,40 108,65 72,65" fill="#30b050"/>
+                <polygon points="75,55 92,80 58,80" fill="#38c058"/>
+                <circle cx="75" cy="85" r="6" fill="#8b4513"/>
+                <ellipse cx="55" cy="60" rx="8" ry="5" fill="#ffd700" opacity=".7"/>
+                <ellipse cx="95" cy="72" rx="6" ry="4" fill="#ffd700" opacity=".5"/>
+              </svg>
+            </div>
+            <div class="art-body">
+              <div class="art-meta">
+                <span class="cat-badge cb-quest">任务攻略</span>
+                <span class="art-date">2024-03-13</span>
+              </div>
+              <h3>春季祭典活动任务全流程图文攻略，奖励不错过</h3>
+              <p>春季祭典限时活动攻略，包含所有子任务触发条件、NPC位置和最终奖励清单。</p>
+              <div class="art-footer"><span>👁 6,891</span><span>💬 89</span></div>
+            </div>
+          </a>
+
+          <!-- 文章4 -->
+          <a href="pages/items.html" class="art-card">
+            <div class="art-thumb">
+              <svg viewBox="0 0 150 120" xmlns="http://www.w3.org/2000/svg" style="height:120px">
+                <rect width="150" height="120" fill="#0a1a3a"/>
+                <ellipse cx="75" cy="65" rx="32" ry="30" fill="#1a3a7a"/>
+                <ellipse cx="75" cy="55" rx="28" ry="22" fill="#2060c0"/>
+                <ellipse cx="75" cy="50" rx="22" ry="16" fill="#3080e8"/>
+                <ellipse cx="75" cy="48" rx="14" ry="10" fill="#60a8ff"/>
+                <polygon points="75,38 78,46 86,46 80,51 82,59 75,54 68,59 70,51 64,46 72,46" fill="#fff" opacity=".9"/>
+                <ellipse cx="40" cy="45" rx="8" ry="6" fill="#2060c0" opacity=".7"/>
+                <ellipse cx="110" cy="55" rx="6" ry="5" fill="#2060c0" opacity=".5"/>
+                <ellipse cx="75" cy="90" rx="25" ry="8" fill="#0a1a3a"/>
+                <line x1="75" y1="68" x2="75" y2="85" stroke="#1a3a7a" stroke-width="4"/>
+              </svg>
+            </div>
+            <div class="art-body">
+              <div class="art-meta">
+                <span class="cat-badge cb-item">道具攻略</span>
+                <span class="art-date">2024-03-12</span>
+              </div>
+              <h3>SSR级精灵蛋最高效获取方法汇总（2024最新版）</h3>
+              <p>精灵蛋是获取稀有精灵的主要途径，整理所有已知获取渠道、刷新时间与概率数据。</p>
+              <div class="art-footer"><span>👁 15,623</span><span>💬 412</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- 中间广告 -->
+      <div class="ad-slot mb-32"><div class="ad-inner ad-728">📢 广告位 728×90</div></div>
+
+      <!-- 精灵推荐 -->
+      <div class="mb-32">
+        <div class="sec-hdr">
+          <h2>⭐ 本周精灵推荐</h2>
+          <a href="pages/spirits.html" class="see-all">精灵图鉴 →</a>
+        </div>
+        <div class="spirit-grid-3">
+
+          <!-- 炎焰魔龙 -->
+          <div class="spc">
+            <div class="spc-head" style="background:linear-gradient(135deg,#b83000,#ff6a20)">
+              <div class="spc-img">
+                <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="28" cy="28" r="28" fill="#8b2000"/>
+                  <ellipse cx="28" cy="32" rx="13" ry="11" fill="#ff6a20"/>
+                  <polygon points="28,6 33,19 23,19" fill="#ff3300"/>
+                  <polygon points="20,10 26,22 14,23" fill="#ff4400"/>
+                  <polygon points="36,10 30,22 42,23" fill="#ff4400"/>
+                  <circle cx="21" cy="26" r="4.5" fill="#fff"/>
+                  <circle cx="35" cy="26" r="4.5" fill="#fff"/>
+                  <circle cx="21" cy="27" r="3" fill="#1a0000"/>
+                  <circle cx="35" cy="27" r="3" fill="#1a0000"/>
+                  <circle cx="22" cy="25.5" r="1.2" fill="#fff"/>
+                  <circle cx="36" cy="25.5" r="1.2" fill="#fff"/>
+                  <path d="M21 35 Q28 40 35 35" stroke="#8b1a00" stroke-width="1.8" fill="none"/>
+                </svg>
+              </div>
+              <div>
+                <h4>炎焰魔龙</h4>
+                <span class="type-pill pill-fire">🔥 火系 · SSR</span>
+              </div>
+            </div>
+            <div class="spc-stats">
+              <div class="stat-row"><span class="lbl">攻击</span><div class="stat-bar"><div class="stat-fill" style="width:92%"></div></div><span class="val">92</span></div>
+              <div class="stat-row"><span class="lbl">防御</span><div class="stat-bar"><div class="stat-fill" style="width:65%"></div></div><span class="val">65</span></div>
+              <div class="stat-row"><span class="lbl">速度</span><div class="stat-bar"><div class="stat-fill" style="width:78%"></div></div><span class="val">78</span></div>
+              <div class="stat-row"><span class="lbl">HP</span><div class="stat-bar"><div class="stat-fill" style="width:85%"></div></div><span class="val">85</span></div>
+            </div>
+            <a href="pages/spirit-detail.html?id=dragon-fire" class="spc-btn">查看培养攻略</a>
+          </div>
+
+          <!-- 深海巨兽 -->
+          <div class="spc">
+            <div class="spc-head" style="background:linear-gradient(135deg,#0a4a8a,#1a7ae8)">
+              <div class="spc-img">
+                <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="28" cy="28" r="28" fill="#083060"/>
+                  <ellipse cx="28" cy="32" rx="14" ry="12" fill="#1a7ae8"/>
+                  <path d="M13 28 Q10 18 22 21 Q15 14 24 17 Q19 8 28 13 Q37 8 32 17 Q41 14 42 21 Q54 18 43 28" fill="#2590f8"/>
+                  <circle cx="21" cy="27" r="4.5" fill="#fff"/>
+                  <circle cx="35" cy="27" r="4.5" fill="#fff"/>
+                  <circle cx="21" cy="28" r="3" fill="#082850"/>
+                  <circle cx="35" cy="28" r="3" fill="#082850"/>
+                  <circle cx="22" cy="26.5" r="1.2" fill="#fff"/>
+                  <circle cx="36" cy="26.5" r="1.2" fill="#fff"/>
+                  <path d="M8 40 Q16 35 21 42 Q10 44 8 40Z" fill="#1a7ae8"/>
+                  <path d="M48 40 Q40 35 35 42 Q46 44 48 40Z" fill="#1a7ae8"/>
+                  <ellipse cx="28" cy="37" rx="6" ry="2" fill="#0e5a9e"/>
+                </svg>
+              </div>
+              <div>
+                <h4>深海巨兽</h4>
+                <span class="type-pill pill-water">💧 水系 · SSR</span>
+              </div>
+            </div>
+            <div class="spc-stats">
+              <div class="stat-row"><span class="lbl">攻击</span><div class="stat-bar"><div class="stat-fill" style="width:70%"></div></div><span class="val">70</span></div>
+              <div class="stat-row"><span class="lbl">防御</span><div class="stat-bar"><div class="stat-fill" style="width:95%"></div></div><span class="val">95</span></div>
+              <div class="stat-row"><span class="lbl">速度</span><div class="stat-bar"><div class="stat-fill" style="width:55%"></div></div><span class="val">55</span></div>
+              <div class="stat-row"><span class="lbl">HP</span><div class="stat-bar"><div class="stat-fill" style="width:98%"></div></div><span class="val">98</span></div>
+            </div>
+            <a href="pages/spirit-detail.html?id=sea-beast" class="spc-btn">查看培养攻略</a>
+          </div>
+
+          <!-- 飓风战鹰 -->
+          <div class="spc">
+            <div class="spc-head" style="background:linear-gradient(135deg,#007a6a,#15b8a0)">
+              <div class="spc-img">
+                <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="28" cy="28" r="28" fill="#005a4a"/>
+                  <ellipse cx="28" cy="32" rx="12" ry="10" fill="#15b8a0"/>
+                  <path d="M8 22 Q20 12 28 20 Q36 12 48 22 Q38 16 28 26 Q18 16 8 22Z" fill="#20d4bc"/>
+                  <circle cx="21" cy="27" r="4.5" fill="#fff"/>
+                  <circle cx="35" cy="27" r="4.5" fill="#fff"/>
+                  <circle cx="21" cy="28" r="3" fill="#003830"/>
+                  <circle cx="35" cy="28" r="3" fill="#003830"/>
+                  <circle cx="22" cy="26.5" r="1.2" fill="#fff"/>
+                  <circle cx="36" cy="26.5" r="1.2" fill="#fff"/>
+                  <polygon points="28,32 26,39 28,37 30,39" fill="#ffe040"/>
+                  <path d="M14 35 Q8 42 18 44" stroke="#15b8a0" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                  <path d="M42 35 Q48 42 38 44" stroke="#15b8a0" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h4>飓风战鹰</h4>
+                <span class="type-pill pill-wind">🌪 风系 · SR</span>
+              </div>
+            </div>
+            <div class="spc-stats">
+              <div class="stat-row"><span class="lbl">攻击</span><div class="stat-bar"><div class="stat-fill" style="width:75%"></div></div><span class="val">75</span></div>
+              <div class="stat-row"><span class="lbl">防御</span><div class="stat-bar"><div class="stat-fill" style="width:60%"></div></div><span class="val">60</span></div>
+              <div class="stat-row"><span class="lbl">速度</span><div class="stat-bar"><div class="stat-fill" style="width:99%"></div></div><span class="val">99</span></div>
+              <div class="stat-row"><span class="lbl">HP</span><div class="stat-bar"><div class="stat-fill" style="width:72%"></div></div><span class="val">72</span></div>
+            </div>
+            <a href="pages/spirit-detail.html?id=wind-hawk" class="spc-btn">查看培养攻略</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 副本攻略 -->
+      <div>
+        <div class="sec-hdr">
+          <h2>🗺️ 热门副本攻略</h2>
+          <a href="pages/dungeons.html" class="see-all">更多副本 →</a>
+        </div>
+        <div class="dungeon-grid-4">
+          <div class="dc">
+            <span class="dc-diff diff-hell">地狱</span>
+            <div class="dc-img">
+              <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="30" r="28" fill="#1a0040"/>
+                <polygon points="30,8 50,45 10,45" fill="#3d0080"/>
+                <rect x="20" y="45" width="20" height="12" rx="2" fill="#2a0060"/>
+                <rect x="26" y="38" width="8" height="18" rx="1" fill="#1a0040"/>
+                <circle cx="30" cy="28" r="8" fill="#8020e0"/>
+                <circle cx="30" cy="28" r="4" fill="#ff4400"/>
+                <polygon points="22,12 28,22 16,22" fill="#6010c0"/>
+                <polygon points="38,12 44,22 32,22" fill="#6010c0"/>
+              </svg>
+            </div>
+            <h4>远古神殿</h4>
+            <p>推荐等级：80+</p>
+            <div class="dc-tags"><span>🥚精灵蛋</span><span>💎宝石</span></div>
+            <a href="pages/guide-detail.html">查看攻略</a>
+          </div>
+          <div class="dc">
+            <span class="dc-diff diff-hard">困难</span>
+            <div class="dc-img">
+              <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="30" r="28" fill="#2a0800"/>
+                <ellipse cx="30" cy="38" rx="20" ry="18" fill="#8b2000"/>
+                <polygon points="30,5 45,35 15,35" fill="#cc3300"/>
+                <circle cx="20" cy="32" rx="6" ry="5" fill="#ff6600"/>
+                <ellipse cx="20" cy="32" rx="6" ry="5" fill="#ff6600"/>
+                <ellipse cx="40" cy="30" rx="5" ry="7" fill="#ff4400"/>
+                <ellipse cx="30" cy="25" rx="8" ry="12" fill="#ff5500"/>
+                <ellipse cx="30" cy="20" rx="5" ry="7" fill="#ffaa00"/>
+              </svg>
+            </div>
+            <h4>熔岩洞窟</h4>
+            <p>推荐等级：50+</p>
+            <div class="dc-tags"><span>🔥火系技能书</span></div>
+            <a href="pages/dungeons.html">查看攻略</a>
+          </div>
+          <div class="dc">
+            <span class="dc-diff diff-mid">中等</span>
+            <div class="dc-img">
+              <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="30" r="28" fill="#0a2010"/>
+                <rect x="8" y="30" width="44" height="22" rx="2" fill="#1a4a20"/>
+                <ellipse cx="20" cy="30" rx="10" ry="16" fill="#2a7a30"/>
+                <ellipse cx="30" cy="25" rx="12" ry="18" fill="#38a336"/>
+                <ellipse cx="42" cy="30" rx="10" ry="14" fill="#2a7a30"/>
+                <circle cx="30" cy="44" r="5" fill="#8b4513"/>
+                <circle cx="18" cy="22" r="3" fill="#ffd700" opacity=".8"/>
+                <circle cx="40" cy="26" r="2" fill="#ffd700" opacity=".6"/>
+              </svg>
+            </div>
+            <h4>幽暗森林</h4>
+            <p>推荐等级：30+</p>
+            <div class="dc-tags"><span>🌿草药</span><span>💰金币</span></div>
+            <a href="pages/dungeons.html">查看攻略</a>
+          </div>
+          <div class="dc">
+            <span class="dc-diff diff-easy">简单</span>
+            <div class="dc-img">
+              <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="30" cy="30" r="28" fill="#0a1838"/>
+                <ellipse cx="30" cy="30" rx="22" ry="16" fill="#1a3a7a"/>
+                <ellipse cx="30" cy="26" rx="18" ry="12" fill="#2060c0"/>
+                <polygon points="30,14 34,24 44,24 36,30 39,40 30,34 21,40 24,30 16,24 26,24" fill="#ffd700"/>
+                <circle cx="18" cy="38" r="4" fill="#3080e8" opacity=".7"/>
+                <circle cx="42" cy="35" r="3" fill="#3080e8" opacity=".5"/>
+                <ellipse cx="30" cy="46" rx="16" ry="5" fill="#0a1838"/>
+              </svg>
+            </div>
+            <h4>新手村试炼</h4>
+            <p>推荐等级：1+</p>
+            <div class="dc-tags"><span>⭐经验</span><span>🎁新手礼包</span></div>
+            <a href="pages/newbie.html">查看攻略</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 右侧边栏 -->
+    <aside>
+      <div class="ad-slot"><div class="ad-inner ad-300x250">📢 广告位 300×250</div></div>
+
+      <div class="sw">
+        <h3>🏆 热门攻略排行</h3>
+        <ol class="hot-list">
+          <li><a href="pages/newbie.html">新手必看：0元起步养成SSR精灵完全指南</a></li>
+          <li><a href="pages/spirits.html">2024年最强阵容推荐与克制搭配思路</a></li>
+          <li><a href="pages/guide-detail.html">远古神殿终极副本一次通关攻略</a></li>
+          <li><a href="pages/quests.html">全隐藏任务收录，错过等一年</a></li>
+          <li><a href="pages/spirits.html">PVP竞技场上分指南——属性克制详解</a></li>
+          <li><a href="pages/quests.html">每日必做任务清单，效率最大化</a></li>
+          <li><a href="pages/events.html">限定精灵获取时间表汇总</a></li>
+        </ol>
+      </div>
+
+      <div class="sw">
+        <h3>⚡ 属性克制速查</h3>
+        <div class="type-chart">
+          <div class="tc-row"><span class="tc-lbl tc-fire">🔥 火</span><span>→</span><span class="tc-lbl tc-wind">🌪 风</span><span class="tc-mul">2×</span></div>
+          <div class="tc-row"><span class="tc-lbl tc-water">💧 水</span><span>→</span><span class="tc-lbl tc-fire">🔥 火</span><span class="tc-mul">2×</span></div>
+          <div class="tc-row"><span class="tc-lbl tc-earth">🌿 土</span><span>→</span><span class="tc-lbl tc-water">💧 水</span><span class="tc-mul">2×</span></div>
+          <div class="tc-row"><span class="tc-lbl tc-wind">🌪 风</span><span>→</span><span class="tc-lbl tc-earth">🌿 土</span><span class="tc-mul">2×</span></div>
+          <div class="tc-row"><span class="tc-lbl tc-light">✨ 光</span><span>→</span><span class="tc-lbl tc-dark">🌑 暗</span><span class="tc-mul">2×</span></div>
+          <div class="tc-row"><span class="tc-lbl tc-dark">🌑 暗</span><span>→</span><span class="tc-lbl tc-light">✨ 光</span><span class="tc-mul">2×</span></div>
+        </div>
+      </div>
+
+      <div class="sw">
+        <h3>📅 今日活动</h3>
+        <div class="daily-ev">
+          <div class="dev-item on"><span class="dev-time">10:00</span><span class="dev-name">晨间精灵巡逻</span></div>
+          <div class="dev-item"><span class="dev-time">14:00</span><span class="dev-name">竞技场积分赛</span></div>
+          <div class="dev-item"><span class="dev-time">20:00</span><span class="dev-name">夜间Boss突袭</span></div>
+          <div class="dev-item"><span class="dev-time">22:00</span><span class="dev-name">公会战结算</span></div>
+        </div>
+      </div>
+
+      <div class="ad-slot"><div class="ad-inner ad-300x600">📢 广告位 300×600</div></div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="ftr-grid">
+      <div class="ftr-about">
+        <div class="ftr-logo">🌟 洛克王国攻略站</div>
+        <p>专注洛克王国游戏攻略，为玩家提供最全面、最及时的游戏指南与精灵培养建议。</p>
+        <div class="ftr-social">
+          <a href="#">微博</a><a href="#">B站</a><a href="#">QQ群</a>
+        </div>
+      </div>
+      <div class="ftr-col">
+        <h4>攻略分类</h4>
+        <ul>
+          <li><a href="pages/spirits.html">精灵图鉴</a></li>
+          <li><a href="pages/dungeons.html">副本攻略</a></li>
+          <li><a href="pages/quests.html">任务指南</a></li>
+          <li><a href="pages/items.html">道具大全</a></li>
+        </ul>
+      </div>
+      <div class="ftr-col">
+        <h4>快速链接</h4>
+        <ul>
+          <li><a href="pages/newbie.html">新手教程</a></li>
+          <li><a href="pages/events.html">活动资讯</a></li>
+          <li><a href="pages/guide-detail.html">热门攻略</a></li>
+          <li><a href="#">关于我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">© 2024 洛克王国攻略站 | 本站为玩家自制攻略网站，与官方无关</div>
+  </div>
+</footer>
+
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+<script src="js/main.js"></script>
+</body>
+</html>
